@@ -1,4 +1,4 @@
-import { avroMetadata, avroRead } from 'icebird'
+import { avroMetadata, avroRead } from 'icebird/avro'
 import { useEffect, useState } from 'react'
 import type { FileSource } from '../../lib/sources/types.js'
 import { parseFileSize } from '../../lib/utils.js'

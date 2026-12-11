@@ -111,6 +111,8 @@ export function parquetDataFrame(from: AsyncBufferFrom, metadata: FileMetaData, 
       cachedColumn[row] ??= { value }
       row++
     }
+    // hightable declares its typed event class but does not export it at runtime
+    // eslint-disable-next-line @typescript-eslint/no-unsafe-class-instance-assignment
     eventTarget.dispatchEvent(new CustomEvent('resolve'))
   }
 

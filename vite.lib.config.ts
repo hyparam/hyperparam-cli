@@ -18,7 +18,7 @@ export default defineConfig({
       name: 'Hyperparam',
       fileName: (format) => `index.${format}.min.js`,
     },
-    rollupOptions: {
+    rolldownOptions: {
       external: ['react', 'react/jsx-runtime', 'react-dom'],
       output: {
         globals: {
